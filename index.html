@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0a0b" />
+  <meta name="description" content="Sushi Panda — sushi frais, rolls croustillants, boxes à partager et livraison sur Alger." />
+  <title>Sushi Panda — Fresh. Bold. Unforgettable.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&family=Permanent+Marker&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="assets/panda-mark.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+  <div class="announcement">
+    <span class="announcement-dot"></span>
+    <span>Frais, généreux, délicieux.</span>
+    <span class="announcement-separator">✦</span>
+    <span>Livraison disponible sur Alger</span>
+    <a href="#menu">Découvrir la carte <span aria-hidden="true">↗</span></a>
+  </div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Sushi Panda, accueil">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" role="img">
+          <circle cx="32" cy="32" r="30" fill="#e5232c" />
+          <circle cx="19" cy="16" r="9" fill="#111" />
+          <circle cx="45" cy="16" r="9" fill="#111" />
+          <path d="M13 30c0-13 8-21 19-21s19 8 19 21c0 14-8 23-19 23S13 44 13 30Z" fill="#fff" />
+          <ellipse cx="23" cy="29" rx="6" ry="9" fill="#111" transform="rotate(28 23 29)" />
+          <ellipse cx="41" cy="29" rx="6" ry="9" fill="#111" transform="rotate(-28 41 29)" />
+          <circle cx="24" cy="29" r="2" fill="#fff" /><circle cx="40" cy="29" r="2" fill="#fff" />
+          <ellipse cx="32" cy="39" rx="4" ry="3" fill="#111" />
+          <path d="M27 44q5 4 10 0" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" />
+          <path d="M44 49 59 59M49 45 62 55" stroke="#d7b58a" stroke-width="2.5" stroke-linecap="round" />
+        </svg>
+      </span>
+      <span class="brand-wordmark"><strong>SUSHI</strong><b>PANDA</b></span>
+    </a>
+
+    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="mainNav" aria-label="Navigation principale">
+      <a href="#menu">La carte</a>
+      <a href="#signature">Nos incontournables</a>
+      <a href="#experience">L'esprit Panda</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="header-cart" id="headerCart" aria-label="Ouvrir le panier">
+      <span class="header-cart-label">Mon panier</span>
+      <span class="cart-icon-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.1 10.1a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 1.9-1.4L21 8H6"/><circle cx="10" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></svg><i id="cartCount">0</i></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-grid-lines" aria-hidden="true"></div>
+      <div class="hero-red-orbit orbit-one" aria-hidden="true"></div>
+      <div class="hero-red-orbit orbit-two" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> THE PANDA WAY <span class="eyebrow-kanji">寿司 パンダ</span></div>
+        <h1 id="heroTitle">SUSHI<br /><em>WITH</em><br /><span>ATTITUDE.</span></h1>
+        <p class="hero-description">Du frais, du croustillant, du caractère. Les classiques japonais rencontrent l'énergie Panda.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#menu">Explorer la carte <span>↗</span></a>
+          <a class="button button-ghost" href="#signature"><span class="play-icon">▶</span> Nos best-sellers</a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-item"><strong>58<span>+</span></strong><small>créations à découvrir</small></div>
+          <div class="proof-divider"></div>
+          <div class="proof-item"><strong>100<span>%</span></strong><small>préparé avec passion</small></div>
+          <div class="proof-divider"></div>
+          <div class="proof-item"><strong>ALG<span>✦</span></strong><small>livraison sur Alger</small></div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Univers Sushi Panda">
+        <div class="hero-stamp">FRESH<br /><b>&</b><br />FEARLESS</div>
+        <div class="hero-image-frame">
+          <img src="assets/box-mix-hero.webp" alt="Panda Mix Box avec sushi et nouilles" />
+          <div class="hero-image-gradient"></div>
+          <span class="hero-image-tag">PANDA MIX BOX <b>3 990 DA</b></span>
+        </div>
+        <div class="hero-panda-wrap">
+          <div class="panda-speech">YUMMY! <span>✦</span></div>
+          <div class="panda-art panda-hero-art" aria-hidden="true">
+            <svg viewBox="0 0 260 270">
+              <ellipse cx="130" cy="250" rx="76" ry="12" fill="#000" opacity=".5" />
+              <path d="M75 174Q45 205 57 240Q90 263 130 258Q170 263 203 240Q215 204 185 174Z" fill="#151518" />
+              <ellipse cx="130" cy="211" rx="42" ry="49" fill="#f4f2ed" />
+              <path d="M62 187Q40 178 29 203Q27 229 58 234Q78 223 77 201Z" fill="#101014" class="panda-arm panda-arm-left" />
+              <path d="M198 187Q220 178 231 203Q233 229 202 234Q182 223 183 201Z" fill="#101014" class="panda-arm panda-arm-right" />
+              <circle cx="79" cy="79" r="27" fill="#101014" />
+              <circle cx="181" cy="79" r="27" fill="#101014" />
+              <path d="M55 110Q55 44 130 39Q205 44 205 110Q205 169 130 175Q55 169 55 110Z" fill="#f4f2ed" />
+              <ellipse cx="96" cy="112" rx="18" ry="25" fill="#111116" transform="rotate(25 96 112)" />
+              <ellipse cx="164" cy="112" rx="18" ry="25" fill="#111116" transform="rotate(-25 164 112)" />
+              <ellipse cx="99" cy="111" rx="6" ry="8" fill="#fff" class="panda-eye" />
+              <ellipse cx="161" cy="111" rx="6" ry="8" fill="#fff" class="panda-eye" />
+              <ellipse cx="130" cy="139" rx="10" ry="7" fill="#111116" />
+              <path d="M119 151Q130 163 141 151" fill="none" stroke="#111116" stroke-width="4" stroke-linecap="round" />
+              <path d="M173 183Q195 164 204 179" fill="none" stroke="#f4f2ed" stroke-width="10" stroke-linecap="round" />
+              <path d="M194 180L228 147M201 185L237 157" stroke="#d5ae7e" stroke-width="4" stroke-linecap="round" />
+              <path d="M70 55Q130 9 190 55" fill="none" stroke="#e5232c" stroke-width="10" stroke-linecap="round" />
+              <circle cx="130" cy="35" r="7" fill="#e5232c" />
+            </svg>
+          </div>
+          <div class="panda-shadow-text">PANDA</div>
+        </div>
+        <div class="floating-sushi floating-sushi-one">🍣</div>
+        <div class="floating-sushi floating-sushi-two">🥢</div>
+        <div class="hero-side-note">ROLL WITH<br />THE GOOD STUFF</div>
+      </div>
+      <a href="#menu" class="scroll-cue"><span></span> SCROLL TO TASTE</a>
+    </section>
+
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <span>FRESH INGREDIENTS</span><b>✦</b><span>BIG FLAVOURS</span><b>✦</b><span>ROLL IT YOUR WAY</span><b>✦</b><span>SUSHI PANDA</span><b>✦</b><span>FRESH INGREDIENTS</span><b>✦</b><span>BIG FLAVOURS</span><b>✦</b><span>ROLL IT YOUR WAY</span><b>✦</b><span>SUSHI PANDA</span><b>✦</b>
+      </div>
+    </div>
+
+    <section class="section signature-section" id="signature">
+      <div class="section-heading section-heading-split">
+        <div><span class="section-kicker">01 / LE CHOIX DU PANDA</span><h2>LES <em>INCONTOURNABLES.</em></h2></div>
+        <p>Des recettes qui mettent tout le monde d'accord. Commence par là, on garde le reste au chaud.</p>
+      </div>
+      <div class="featured-grid">
+        <article class="featured-card featured-large">
+          <div class="featured-card-top"><span class="featured-label">À PARTAGER</span><span class="featured-index">01</span></div>
+          <img src="assets/box-panda-hero.webp" alt="Box Panda, assortiment de 18 pièces" loading="lazy" />
+          <div class="featured-card-bottom"><div><h3>BOX PANDA</h3><p>18 pièces • pour 2 personnes</p></div><strong>1 990 <small>DA</small></strong></div>
+          <button class="featured-add" data-add="box-panda" aria-label="Ajouter Box Panda au panier">+</button>
+        </article>
+        <article class="featured-card featured-red">
+          <div class="featured-card-top"><span class="featured-label">ROLLS D'EXCEPTION</span><span class="featured-index">02</span></div>
+          <img src="assets/signature-1.webp" alt="Volcano Roll signature" loading="lazy" />
+          <div class="featured-card-bottom"><div><h3>VOLCANO ROLL</h3><p>8 pièces • signature</p></div><strong>1 990 <small>DA</small></strong></div>
+          <button class="featured-add" data-add="volcano-roll" aria-label="Ajouter Volcano Roll au panier">+</button>
+        </article>
+        <article class="featured-card featured-white">
+          <div class="featured-card-top"><span class="featured-label">BOWL TIME</span><span class="featured-index">03</span></div>
+          <img src="assets/poke-1.webp" alt="Poke bowl au saumon frais" loading="lazy" />
+          <div class="featured-card-bottom"><div><h3>POKE SAUMON</h3><p>Saumon frais & légumes</p></div><strong>1 980 <small>DA</small></strong></div>
+          <button class="featured-add" data-add="poke-salmon" aria-label="Ajouter Poke Bowl saumon au panier">+</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section menu-heading">
+        <div class="section-heading">
+          <span class="section-kicker">02 / LE MENU COMPLET</span>
+          <h2>CHOISIS TON <em>MOOD.</em></h2>
+          <p class="menu-intro">Du maki tout doux au crispy qui fait du bruit — tout le clan est là.</p>
+        </div>
+        <div class="menu-toolbar">
+          <label class="search-box" for="productSearch">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+            <input id="productSearch" type="search" placeholder="Rechercher un sushi..." autocomplete="off" />
+            <kbd>/</kbd>
+          </label>
+          <span class="result-count" id="resultCount">58 créations</span>
+        </div>
+        <div class="category-chips" id="categoryChips" aria-label="Filtrer par catégorie"></div>
+      </div>
+      <div class="section menu-grid" id="productGrid" aria-live="polite"></div>
+      <div class="menu-empty" id="menuEmpty" hidden>
+        <span>🍣</span><h3>Oups, pas de roll ici.</h3><p>Essaie un autre mot ou une autre catégorie.</p>
+        <button class="button button-primary" id="resetFilters">Voir toute la carte</button>
+      </div>
+    </section>
+
+    <section class="experience-section" id="experience">
+      <div class="experience-pattern" aria-hidden="true"></div>
+      <div class="section experience-inner">
+        <div class="experience-copy">
+          <span class="section-kicker">03 / L'ESPRIT PANDA</span>
+          <h2>GOOD FOOD.<br /><em>GOOD MOOD.</em><br />NO BAD ROLLS.</h2>
+          <p>Chez Sushi Panda, on aime les ingrédients frais, les saveurs généreuses et les petits moments qui méritent un grand plateau.</p>
+          <div class="experience-values">
+            <div><span>01</span><b>Ingrédients frais</b></div>
+            <div><span>02</span><b>Préparé avec passion</b></div>
+            <div><span>03</span><b>Saveurs authentiques</b></div>
+          </div>
+          <a href="#menu" class="text-link">Trouve ton prochain favori <span>↗</span></a>
+        </div>
+        <div class="experience-art">
+          <div class="experience-red-circle"></div>
+          <div class="panda-art panda-experience-art" aria-hidden="true">
+            <svg viewBox="0 0 260 270">
+              <ellipse cx="130" cy="250" rx="76" ry="12" fill="#000" opacity=".45" />
+              <path d="M75 174Q45 205 57 240Q90 263 130 258Q170 263 203 240Q215 204 185 174Z" fill="#151518" />
+              <ellipse cx="130" cy="211" rx="42" ry="49" fill="#f4f2ed" />
+              <path d="M62 187Q40 178 29 203Q27 229 58 234Q78 223 77 201Z" fill="#101014" class="panda-arm panda-arm-left" />
+              <path d="M198 187Q220 178 231 203Q233 229 202 234Q182 223 183 201Z" fill="#101014" class="panda-arm panda-arm-right" />
+              <circle cx="79" cy="79" r="27" fill="#101014" /><circle cx="181" cy="79" r="27" fill="#101014" />
+              <path d="M55 110Q55 44 130 39Q205 44 205 110Q205 169 130 175Q55 169 55 110Z" fill="#f4f2ed" />
+              <ellipse cx="96" cy="112" rx="18" ry="25" fill="#111116" transform="rotate(25 96 112)" /><ellipse cx="164" cy="112" rx="18" ry="25" fill="#111116" transform="rotate(-25 164 112)" />
+              <ellipse cx="99" cy="111" rx="6" ry="8" fill="#fff" class="panda-eye" /><ellipse cx="161" cy="111" rx="6" ry="8" fill="#fff" class="panda-eye" />
+              <ellipse cx="130" cy="139" rx="10" ry="7" fill="#111116" /><path d="M119 151Q130 163 141 151" fill="none" stroke="#111116" stroke-width="4" stroke-linecap="round" />
+              <path d="M70 55Q130 9 190 55" fill="none" stroke="#e5232c" stroke-width="10" stroke-linecap="round" /><circle cx="130" cy="35" r="7" fill="#e5232c" />
+            </svg>
+          </div>
+          <div class="panda-roundel">PANDA<br /><span>POWER</span></div>
+          <div class="panda-chopsticks">🥢</div>
+          <span class="vertical-japanese">美味しい • 寿司</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="order-steps section">
+      <div class="section-heading centered-heading">
+        <span class="section-kicker">04 / SIMPLE COMME BONJOUR</span>
+        <h2>TON SUSHI. <em>TON RYTHME.</em></h2>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card"><span class="step-number">01</span><div class="step-icon">🍱</div><h3>CHOISIS</h3><p>Explore le menu et compose ton panier.</p></article>
+        <article class="step-card"><span class="step-number">02</span><div class="step-icon">💬</div><h3>CONFIRME</h3><p>Envoie ta commande directement sur WhatsApp.</p></article>
+        <article class="step-card"><span class="step-number">03</span><div class="step-icon">🛵</div><h3>SAVOURE</h3><p>L'équipe confirme les détails et la livraison sur Alger.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-top section">
+      <div class="footer-brand-column">
+        <a class="brand footer-brand" href="#top">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#e5232c"/><circle cx="19" cy="16" r="9" fill="#111"/><circle cx="45" cy="16" r="9" fill="#111"/><path d="M13 30c0-13 8-21 19-21s19 8 19 21c0 14-8 23-19 23S13 44 13 30Z" fill="#fff"/><ellipse cx="23" cy="29" rx="6" ry="9" fill="#111" transform="rotate(28 23 29)"/><ellipse cx="41" cy="29" rx="6" ry="9" fill="#111" transform="rotate(-28 41 29)"/><circle cx="24" cy="29" r="2" fill="#fff"/><circle cx="40" cy="29" r="2" fill="#fff"/><ellipse cx="32" cy="39" rx="4" ry="3" fill="#111"/><path d="M27 44q5 4 10 0" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round"/></svg></span>
+          <span class="brand-wordmark"><strong>SUSHI</strong><b>PANDA</b></span>
+        </a>
+        <p>Fresh sushi. Big panda energy.<br />On se retrouve autour d'un plateau ?</p>
+        <a class="instagram-link" href="https://www.instagram.com/sushipanda.alg/" target="_blank" rel="noopener noreferrer"><span>◎</span> @sushipanda.alg <b>↗</b></a>
+      </div>
+      <div class="footer-column"><h4>EXPLORER</h4><a href="#menu">Toute la carte</a><a href="#signature">Nos incontournables</a><a href="#experience">L'esprit Panda</a></div>
+      <div class="footer-column"><h4>COMMANDER</h4><a href="tel:0698056366">0698 05 63 66</a><a href="tel:0549648261">0549 64 82 61</a><span>Livraison sur Alger</span></div>
+      <div class="footer-column footer-hours"><h4>HORAIRES</h4><p><b>Sam. – Jeu.</b><span>11h – 02h</span></p><p><b>Vendredi</b><span>16h – 23h</span></p><small>Horaires indiqués sur le profil Instagram fourni.</small></div>
+    </div>
+    <div class="footer-bottom section"><span>© <span id="currentYear"></span> SUSHI PANDA. Tous droits réservés.</span><span>FAIT AVEC <b>♥</b> ET UN PEU DE WASABI.</span><a href="#top">RETOUR EN HAUT ↑</a></div>
+  </footer>
+
+  <button class="floating-panda" id="floatingPanda" aria-label="Afficher le conseil du Panda">
+    <span class="floating-panda-face"><span class="mini-ear left"></span><span class="mini-ear right"></span><span class="mini-eye left"></span><span class="mini-eye right"></span><span class="mini-nose"></span></span>
+    <span class="floating-panda-dot"></span>
+  </button>
+  <div class="panda-helper-bubble" id="pandaHelperBubble" role="status">Psst… le bonheur est dans le panier. <button id="closePandaBubble" aria-label="Fermer">×</button></div>
+
+  <button class="floating-cart" id="floatingCart" aria-label="Ouvrir le panier">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.1 10.1a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 1.9-1.4L21 8H6"/><circle cx="10" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></svg>
+    <span>Panier</span><b id="floatingCartCount">0</b>
+  </button>
+
+  <div class="cart-overlay" id="cartOverlay" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Votre panier" aria-hidden="true">
+    <div class="drawer-header"><div><span class="section-kicker">TA SÉLECTION</span><h2>MON <em>PANIER.</em></h2></div><button class="drawer-close" id="closeCart" aria-label="Fermer le panier">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><div class="empty-panda">🐼</div><h3>Ton panier est tout vide.</h3><p>Il est temps de choisir tes favoris.</p><button class="button button-primary" id="continueShopping">Voir la carte</button></div>
+    <div class="cart-summary" id="cartSummary" hidden>
+      <div class="subtotal-line"><span>Sous-total</span><strong id="cartSubtotal">0 DA</strong></div>
+      <p class="delivery-note">Les frais et détails de livraison sont confirmés par l'équipe.</p>
+      <form id="checkoutForm" class="checkout-form">
+        <label>Ton nom<input type="text" id="customerName" name="name" placeholder="Nom et prénom" required maxlength="70" /></label>
+        <label>Numéro de téléphone<input type="tel" id="customerPhone" name="phone" placeholder="0X XX XX XX XX" required maxlength="20" /></label>
+        <label>Adresse de livraison<textarea id="customerAddress" name="address" placeholder="Quartier, commune, adresse..." rows="2" required maxlength="180"></textarea></label>
+        <label>Note (facultatif)<textarea id="customerNote" name="note" placeholder="Une précision pour la commande ?" rows="2" maxlength="220"></textarea></label>
+        <button type="submit" class="button button-primary checkout-button">Commander sur WhatsApp <span>↗</span></button>
+      </form>
+      <small class="checkout-disclaimer">Aucun paiement en ligne : ta commande sera envoyée à Sushi Panda pour confirmation.</small>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"><span>✦</span><p id="toastMessage">Ajouté au panier !</p></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
